@@ -1,0 +1,5 @@
+{
+  "name": "Conversor de Custos e Medidas",
+  "description": "Aplicativo para conversão de custos de pacotes para unidades e de quilos para metros.",
+  "requestFramePermissions": []
+}
